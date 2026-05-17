@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "Amphibians": [
+      "Frog", "Salamander", "Toad", "Newt", "Axolotl",
+      "Caecilian", "Tree Frog", "Bullfrog", "Poison Dart Frog", "Mudpuppy",
+      "Fire Salamander", "African Clawed Frog", "Glass Frog", "Cane Toad", "Tiger Salamander"
+    ],
+    "Aquatic": [
+      "Shark", "Dolphin", "Whale", "Octopus", "Crab",
+      "Lobster", "Jellyfish", "Seahorse", "Tuna", "Salmon",
+      "Stingray", "Squid", "Clownfish", "Piranha", "Swordfish"
+    ],
+    "Aerial": [
+      "Eagle", "Sparrow", "Pigeon", "Falcon", "Hawk",
+      "Owl", "Parrot", "Peacock", "Crow", "Seagull",
+      "Flamingo", "Hummingbird", "Woodpecker", "Swan", "Bat"
+    ]
+  },
+  "category_colors": {
+    "Amphibians": "#00ff88",
+    "Aquatic": "#00cfff",
+    "Aerial": "#ff6b9d"
+  },
+  "category_descriptions": {
+    "Amphibians": "Cold-blooded vertebrates that live both in water and on land",
+    "Aquatic": "Animals that live primarily in water environments",
+    "Aerial": "Animals that fly or spend significant time in the air"
+  }
+}
